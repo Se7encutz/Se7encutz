@@ -1,0 +1,21 @@
+SE7ENCUTZ ONLINE BOEKEN
+
+Bestanden:
+- index.html: openbare website met direct boeken
+- admin.html: eigenaar-dashboard
+- supabase_setup.sql: databasefuncties en toegangsregels
+- logo en fotos: beeldmateriaal
+
+EERST DOEN:
+1. Open Supabase SQL Editor.
+2. Maak een NIEUWE query en plak de volledige inhoud van supabase_setup.sql.
+3. Druk Run. Controleer dat Success verschijnt.
+4. Upload de hele map naar een HTTPS-webhost; behoud de mapstructuur.
+5. Open admin.html en log in met Adar.seven2011@icloud.com en het wachtwoord dat je zelf in Supabase hebt ingesteld.
+
+LET OP:
+- De publishable key staat in de openbare website; dat is de bedoelde publieke sleutel.
+- Deel nooit een secret/service_role key of databasewachtwoord.
+- Dit pakket stuurt geen automatische WhatsApp-berichten. Na een geslaagde boeking kan de klant zelf op de WhatsApp-knop drukken om jou te informeren.
+- Test eerst een proefboeking en annulering voordat je de site aan klanten geeft.
+- Een echte publieke website vereist nog hosting en het uploaden van deze bestanden.
